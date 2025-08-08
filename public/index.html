@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Issila School Life</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+    <style>
+      body {
+        font-family: 'Open Sans', sans-serif;
+      }
+      .font-poppins {
+        font-family: 'Poppins', sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-black">
+    <!-- Header -->
+    <header class="bg-yellow-400 flex justify-between items-center p-4 shadow-md">
+      <img src="./imagess/mini.png" alt="Issila Logo" class="h-10" />
+      <button class="bg-green-600 hover:bg-green-700 text-white font-semibold text-[18px] px-4 py-1 rounded tracking-wider font-['Open Sans']">
+        Login
+      </button>
+    </header>
+
+    <!-- Mobile Banner -->
+    <div class="block md:hidden px-4 pt-6 pb-8 max-w-[600px] mx-auto">
+      <div class="relative w-full h-[300px] overflow-hidden rounded-lg shadow-md">
+        <img src="./imagess/bg.png" alt="Banner" class="w-full h-full object-cover object-[center_30%]" />
+        <div class="absolute inset-0 bg-black bg-opacity-40 flex flex-col items-center justify-center text-white px-4 text-center">
+          <h2 class="font-poppins text-[24px] font-bold leading-tight">Welcome to Issila School Life</h2>
+          <p class="text-[14px] mt-2">Your gateway to school services and updates.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="flex flex-col md:flex-row max-w-screen-xl mx-auto">
+      <!-- Sidebar -->
+      <aside class="bg-white w-full md:w-64 p-4 border-r">
+        <div class="mb-4 hidden md:block">
+          <img src="./imagess/logo.png" alt="Logo" />
+        </div>
+
+        <!-- Weekly Menu Section -->
+        <div class="mb-6">
+          <h2 class="font-poppins font-bold text-lg mb-2">Weekly Menu</h2>
+          <ul class="space-y-2">
+            <!-- Repeatable Menu Item -->
+            <li class="flex items-center gap-2 text-black">
+              <img src="imagess/hat.png" class="h-4 block md:hidden" />
+              <img src="imagess/ado.png" class="h-4 hidden md:block" />
+              <span class="text-base">Nursery School</span>
+              <button class="ml-auto p-2 flex items-center justify-center">
+                <img src="imagess/newdown.png" alt="Download" class="h-8 w-8 block md:hidden" />
+                <img src="imagess/down.png" alt="Download" class="h-6 w-6 hidden md:block" />
+              </button>
+            </li>
+
+            <li class="flex items-center gap-2">
+              <img src="imagess/nohat.png" class="h-4 block md:hidden" />
+              <img src="imagess/ado.png" class="h-4 hidden md:block" />
+              <span class="text-base">Primary School</span>
+              <button class="ml-auto p-2 flex items-center justify-center">
+                <img src="imagess/newdown.png" alt="Download" class="h-8 w-8 block md:hidden" />
+                <img src="imagess/down.png" alt="Download" class="h-6 w-6 hidden md:block" />
+              </button>
+            </li>
+
+            <li class="flex items-center gap-2">
+              <img src="imagess/other.png" class="h-4 block md:hidden" />
+              <img src="imagess/ado.png" class="h-4 hidden md:block" />
+              <span class="text-base">Kanika Establishment</span>
+              <button class="ml-auto p-2 flex items-center justify-center">
+                <img src="imagess/newdown.png" alt="Download" class="h-8 w-8 block md:hidden" />
+                <img src="imagess/down.png" alt="Download" class="h-6 w-6 hidden md:block" />
+              </button>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Downloads Section -->
+        <div>
+          <h2 class="font-poppins font-bold text-lg mb-2">Downloads</h2>
+          <ul>
+            <li class="flex items-center gap-2">
+              <img src="imagess/coro.png" class="h-4 block md:hidden" />
+              <img src="imagess/ado.png" class="h-4 hidden md:block" />
+              <span class="text-base">Coronavirus Scheffler</span>
+              <button class="ml-auto p-2 flex items-center justify-center">
+                <img src="imagess/newdown.png" alt="Download" class="h-8 w-8 block md:hidden" />
+                <img src="imagess/down.png" alt="Download" class="h-6 w-6 hidden md:block" />
+              </button>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Section -->
+      <section class="flex-1 p-4 md:p-8">
+        <!-- Desktop Banner -->
+        <div class="hidden md:block relative mb-6 w-full h-[350px] rounded overflow-hidden">
+          <img src="./imagess/bg.png" alt="Banner" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-white bg-black/40 text-center px-6">
+            <h2 class="font-poppins text-[24px] font-bold leading-[45px] tracking-wide">Welcome to Issila School Life</h2>
+            <p class="text-[14px] mt-2">Your gateway to school services and updates.</p>
+          </div>
+        </div>
+
+        <!-- News and Info Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- News Section -->
+          <div>
+            <h2 class="font-poppins text-[24px] font-bold mb-1">School Life News</h2>
+            <p class="text-[16px] font-semibold text-gray-500 mb-4">Explore the services we offer to enhance your school experience.</p>
+
+            <!-- News Card 1 -->
+            <div class="bg-white shadow-sm rounded p-4 border flex items-start gap-4 mb-4">
+              <img src="imagess/cali.png" alt="Calendar Icon" class="w-10 h-10 object-contain hidden md:block" />
+              <img src="imagess/newcali.png" alt="Calendar Icon" class="w-10 h-10 object-contain block md:hidden" />
+              <div class="flex-1">
+                <p class="font-poppins font-semibold text-[14px] leading-6">Registration Reminder – [17/03/25]</p>
+                <p class="text-[14px] mt-1 text-gray-700">
+                  Lorem ipsum dolor sit amet consectetur. Laoreet id turpis sed pulvinar viverra egestas mauris posuere.
+                  Pretium dictum porttitor tincidunt proin mi faucibus et. Amet donec vel cursus turpis.
+                </p>
+              </div>
+              <button class="ml-auto p-2">
+                <img src="imagess/sidearr.png" alt="Arrow" class="w-5 h-5 object-contain" />
+              </button>
+            </div>
+
+            <!-- News Card 2 -->
+            <div class="bg-white shadow-sm rounded p-4 border flex items-start gap-4">
+              <img src="imagess/cali.png" alt="Calendar Icon" class="w-10 h-10 object-contain hidden md:block" />
+              <img src="imagess/newcali.png" alt="Calendar Icon" class="w-10 h-10 object-contain block md:hidden" />
+              <div class="flex-1">
+                <p class="font-poppins font-semibold text-[14px] leading-6">Spring is Coming!</p>
+              </div>
+              <button class="ml-auto p-2">
+                <img src="imagess/sidearr.png" alt="Arrow" class="w-5 h-5 object-contain" />
+              </button>
+            </div>
+
+            <a href="#" class="text-[14px] font-semibold underline text-[#BFA9A1] mt-4 hidden md:inline-block">
+              View the archiver
+            </a>
+          </div>
+
+          <!-- General Info -->
+          <div>
+            <h2 class="font-poppins text-[24px] font-bold mb-2">General Information</h2>
+            <p class="text-[16px] text-gray-700 leading-8">
+              Lorem ipsum dolor sit amet consectetur. Aliquet libero feugiat integer lorem rutrum lobortis diam aliquam faucibus.
+              Placerat id eu morbi tincidunt amet neque quis faucibus accumsan. Auctor arcu neque odio amet sapien.
+              In nibh in sed lorem tempor. Nibh dignissim cras massa mauris nec.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
